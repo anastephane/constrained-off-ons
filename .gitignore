@@ -1,0 +1,22 @@
+# Dados (baixados/gerados localmente; não vão para o GitHub)
+01.data/raw/*/
+01.data/interim/*
+!01.data/interim/.gitkeep
+01.data/processed/*
+!01.data/processed/.gitkeep
+01.data/powerbi/
+
+# Figuras geradas (versione só as escolhidas para o portfólio, em 02.reports/portfolio/)
+02.reports/figures/*
+!02.reports/figures/.gitkeep
+
+# Cópias de segurança e ambiente
+_backup_*/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Power BI / Office temporários
+*.pbix.bak
+~$*
